@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block contenido %}
+<h2>Resultado Ejercicio 1</h2>
+
+<p><strong>Nombre:</strong> {{ nombre }}</p>
+<p><strong>Total sin descuento:</strong> ${{ total_sin_desc }}</p>
+<p><strong>Total con descuento:</strong> ${{ total_con_desc }}</p>
+
+<a href="/">Volver al menú</a>
+{% endblock %}
